@@ -1,0 +1,6 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:global
+#
+waypoint:Uga Buga:U:-306:67:533:2:true:0:gui.xaero_default:false:0:false
+waypoint:Ugabuga:U:-299:67:526:5:false:0:gui.xaero_default:false:0:false
+waypoint:Mi:M:-316:66:995:7:false:0:gui.xaero_default:false:0:false

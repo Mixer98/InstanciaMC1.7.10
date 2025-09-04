@@ -1,0 +1,21 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:global
+#
+waypoint:gui.xaero_deathpoint:D:-498:69:185:0:false:1:gui.xaero_default:false:0:true
+waypoint:gui.xaero_deathpoint_old:D:-498:69:185:0:false:0:gui.xaero_default:false:0:true
+waypoint:gui.xaero_deathpoint_old:D:-498:69:185:0:false:0:gui.xaero_default:false:0:true
+waypoint:gui.xaero_deathpoint_old:D:-498:69:185:0:false:0:gui.xaero_default:false:0:true
+waypoint:Petroleo:P:1282:66:3109:10:false:0:gui.xaero_default:false:0:false
+waypoint:gui.xaero_deathpoint_old:D:613:66:2832:0:false:0:gui.xaero_default:false:0:true
+waypoint:gui.xaero_deathpoint_old:D:613:66:2832:0:false:0:gui.xaero_default:false:0:true
+waypoint:gui.xaero_deathpoint_old:D:613:66:2832:0:false:0:gui.xaero_default:false:0:true
+waypoint:Mina:M:-183:28:1802:13:false:0:gui.xaero_default:false:0:false
+waypoint:Gefe:G:-120:72:3115:7:false:0:gui.xaero_default:false:0:false
+waypoint:Lava:L:-331:13:2617:6:false:0:gui.xaero_default:false:0:false
+waypoint:gui.xaero_deathpoint_old:D:-389:36:2670:0:false:0:gui.xaero_default:false:0:true
+waypoint:Jefe:J:-384:41:2672:12:false:0:gui.xaero_default:false:0:false
+waypoint:gui.xaero_deathpoint_old:D:-131:23:1851:0:false:0:gui.xaero_default:false:0:true
+waypoint:Torre Del Mago 1:T:-336:64:2783:1:false:0:gui.xaero_default:false:0:false
+waypoint:Totem:T:-1075:81:2276:2:false:0:gui.xaero_default:false:0:false
+waypoint:Casa:C:-500:72:2788:5:false:0:gui.xaero_default:false:0:false
+waypoint:Minechaft:M:-465:26:2714:8:false:0:gui.xaero_default:false:0:false

@@ -1,0 +1,5 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:global
+#
+waypoint:BLizes:B:146:67:571:14:false:0:gui.xaero_default:false:0:false
+waypoint:Portal:P:-82:62:340:13:false:0:gui.xaero_default:false:0:false

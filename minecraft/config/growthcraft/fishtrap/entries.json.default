@@ -1,0 +1,380 @@
+{
+  "comment": "",
+  "data": [
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Botas de cuero",
+        "mod_id": "minecraft",
+        "name": "leather_boots",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.9,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Cuero",
+        "mod_id": "minecraft",
+        "name": "leather",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Hueso",
+        "mod_id": "minecraft",
+        "name": "bone",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 3,
+      "item": {
+        "ore": null,
+        "comment": "Frasco con agua",
+        "mod_id": "minecraft",
+        "name": "potion",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Hilo",
+        "mod_id": "minecraft",
+        "name": "string",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 2,
+      "item": {
+        "ore": null,
+        "comment": "Caña de pescar",
+        "mod_id": "minecraft",
+        "name": "fishing_rod",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.9,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Cuenco",
+        "mod_id": "minecraft",
+        "name": "bowl",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 10,
+      "item": {
+        "ore": null,
+        "comment": "Palo",
+        "mod_id": "minecraft",
+        "name": "stick",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Saco de tinta",
+        "mod_id": "minecraft",
+        "name": "dye",
+        "amount": 5,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "junk",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Carne podrida",
+        "mod_id": "minecraft",
+        "name": "rotten_flesh",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "treasure",
+      "weight": 3,
+      "item": {
+        "ore": null,
+        "comment": "Nenúfar",
+        "mod_id": "minecraft",
+        "name": "waterlily",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "treasure",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Etiqueta",
+        "mod_id": "minecraft",
+        "name": "name_tag",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "treasure",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Montura",
+        "mod_id": "minecraft",
+        "name": "saddle",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "treasure",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Arco",
+        "mod_id": "minecraft",
+        "name": "bow",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.25,
+      "enchanted": true
+    },
+    {
+      "comment": "",
+      "group": "treasure",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Caña de pescar",
+        "mod_id": "minecraft",
+        "name": "fishing_rod",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.25,
+      "enchanted": true
+    },
+    {
+      "comment": "",
+      "group": "treasure",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Libro",
+        "mod_id": "minecraft",
+        "name": "book",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": true
+    },
+    {
+      "comment": "",
+      "group": "fish",
+      "weight": 60,
+      "item": {
+        "ore": null,
+        "comment": "Pescado crudo",
+        "mod_id": "minecraft",
+        "name": "fish",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "fish",
+      "weight": 25,
+      "item": {
+        "ore": null,
+        "comment": "Salmón crudo",
+        "mod_id": "minecraft",
+        "name": "fish",
+        "amount": 1,
+        "meta": 1
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "fish",
+      "weight": 2,
+      "item": {
+        "ore": null,
+        "comment": "Pez payaso",
+        "mod_id": "minecraft",
+        "name": "fish",
+        "amount": 1,
+        "meta": 2
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "fish",
+      "weight": 13,
+      "item": {
+        "ore": null,
+        "comment": "Pez globo",
+        "mod_id": "minecraft",
+        "name": "fish",
+        "amount": 1,
+        "meta": 3
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "mineral",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Gancho de cuerda",
+        "mod_id": "minecraft",
+        "name": "tripwire_hook",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "mineral",
+      "weight": 10,
+      "item": {
+        "ore": null,
+        "comment": "Lingote de hierro",
+        "mod_id": "minecraft",
+        "name": "iron_ingot",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "mineral",
+      "weight": 5,
+      "item": {
+        "ore": null,
+        "comment": "Pepita de oro",
+        "mod_id": "minecraft",
+        "name": "gold_nugget",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "legendary",
+      "weight": 1,
+      "item": {
+        "ore": null,
+        "comment": "Lingote de oro",
+        "mod_id": "minecraft",
+        "name": "gold_ingot",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    },
+    {
+      "comment": "",
+      "group": "legendary",
+      "weight": 10,
+      "item": {
+        "ore": null,
+        "comment": "Diamante",
+        "mod_id": "minecraft",
+        "name": "diamond",
+        "amount": 1,
+        "meta": 0
+      },
+      "damage_variance": 0.0,
+      "enchanted": false
+    }
+  ]
+}

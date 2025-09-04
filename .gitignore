@@ -1,0 +1,14 @@
+# Excluir carpetas pesadas de Minecraft
+minecraft/mods/
+minecraft/saves/
+minecraft/resourcepacks/
+minecraft/logs/
+minecraft/crash-reports/
+minecraft/screenshots/
+
+# Archivos temporales de Java
+*.log
+*.tmp
+
+# Archivos de PrismLauncher que no quieres versionar
+instance.lock
